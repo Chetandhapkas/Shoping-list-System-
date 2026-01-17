@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Billing Management System | C++ Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            color: #111827;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1f2937, #111827);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e5e7eb;
+            color: #1f2937;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #374151;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .media {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .media img, .media video {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #d1d5db;
+        }
+
+        .note {
+            background-color: #f9fafb;
+            padding: 15px;
+            border-left: 4px solid #2563eb;
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Shop Billing Management System</h1>
+    <p>C++ Console-Based Multi-Shop Billing Application</p>
+</header>
+
+<section>
+    <h2>Project Introduction</h2>
+    <p>
+        The Shop Billing Management System is a console-based application developed in C++.
+        The main objective of this project is to simulate a real-world billing system used
+        in retail stores where multiple shops operate under one system.
+    </p>
+    <p>
+        The system allows users to select shops, purchase items with brand selection,
+        apply discounts, calculate taxes, generate detailed bills, and complete payments
+        using multiple payment methods.
+    </p>
+</section>
+
+<section>
+    <h2>System Architecture</h2>
+    <ul>
+        <li>Menu-driven console interface</li>
+        <li>Array-based data storage (no database used)</li>
+        <li>Shop-wise product categorization</li>
+        <li>Separate logic for billing, discount, and payment</li>
+    </ul>
+
+    <div class="note">
+        <strong>Note:</strong> This project is designed for learning purposes and focuses on
+        logic building, control structures, and modular programming in C++.
+    </div>
+</section>
+
+<section>
+    <h2>Available Shops</h2>
+
+    <h3>1. Cloth Shop</h3>
+    <ul>
+        <li>Items: T-shirt, Pant, Shirt, Jacket, Kurta</li>
+        <li>Multiple brands per item</li>
+        <li>Brand-based discount support</li>
+    </ul>
+
+    <h3>2. Electronics Shop</h3>
+    <ul>
+        <li>Items: TV, Fridge, Fan, Microwave, Camera</li>
+        <li>Higher tax rate compared to other shops</li>
+        <li>Fixed unit-based pricing</li>
+    </ul>
+
+    <h3>3. Utensils Shop</h3>
+    <ul>
+        <li>Items: Plate, Spoon, Cooker, Pan, Glass</li>
+        <li>Includes Crockery submenu</li>
+        <li>Extra discount for bulk quantity</li>
+    </ul>
+
+    <h3>4. Grocery Shop</h3>
+    <ul>
+        <li>Items: Rice, Sugar, Oil, Salt, Tea</li>
+        <li>Unit-based quantity (kg, grams, liters)</li>
+        <li>Lower tax rate</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Crockery Submenu</h2>
+    <p>
+        The crockery section is a special submenu under the Utensils Shop.
+        Items are sold in sets or dozens and include automatic discount handling.
+    </p>
+    <ul>
+        <li>Cup sets</li>
+        <li>Dinner sets</li>
+        <li>Dish and bowl sets</li>
+        <li>Separate crockery bill viewing option</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Billing Logic</h2>
+    <ul>
+        <li>Item-wise total calculation</li>
+        <li>Discount applied before tax</li>
+        <li>CGST and SGST calculated per shop</li>
+        <li>Extra discount logic for utensil quantity</li>
+        <li>Shop-wise and final combined bill</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Payment System</h2>
+    <p>
+        The payment module supports multiple payment methods and allows partial payments
+        until the full amount is cleared.
+    </p>
+
+    <ul>
+        <li>Credit Card</li>
+        <li>Debit Card</li>
+        <li>UPI</li>
+        <li>Cash (with change return)</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Project Media</h2>
+    <p>Sample screenshots and a demo video of the program execution.</p>
+
+    <div class="media">
+        <img src="ss1.png" alt="Main Menu Screenshot">
+        <img src="ss2.png" alt="Billing Output Screenshot">
+
+        <video controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+
+<section>
+    <h2>How to Run the Project</h2>
+    <ol>
+        <li>Open the source code in a C++ compiler</li>
+        <li>Compile the program</li>
+        <li>Run the executable file</li>
+        <li>Follow the on-screen menu options</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Project Scope</h2>
+    <ul>
+        <li>Academic project</li>
+        <li>Console application</li>
+        <li>Focus on C++ fundamentals and logic</li>
+        <li>No external libraries or database used</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Author</h2>
+    <p><strong>Chetan Dhapkas</strong></p>
+    <p>Student of Information Technology and Engineering</p>
+</section>
+
+<footer>
+    <p>Shop Billing Management System | C++ Project</p>
+    <p>Developed by Chetan Dhapkas</p>
+</footer>
+
+</body>
+</html>
